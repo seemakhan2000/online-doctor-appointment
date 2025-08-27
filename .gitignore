@@ -1,0 +1,25 @@
+# === NODE MODULES ===
+/backend/node_modules/
+
+# === ENV FILES ===
+/backend/.env
+/frontend/utils/config.js
+
+
+
+# === LOGS & SYSTEM FILES ===
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# === FRONTEND BUILD 
+/frontend/dist/
+/frontend/build/
+
+# === BACKEND PUBLIC UPLOADS ===
+/backend/public/uploads/
+
+# === IGNORE frontend images ===
+/frontend/images/
